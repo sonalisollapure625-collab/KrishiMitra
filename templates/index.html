@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KrishiMitra - Your Farming Friend</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">🌱 KrishiMitra</div>
+        <p>Your Smart Farming Assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Namaste, Farmer! 🙏</h1>
+            <p>Ask me anything about farming, crops, diseases, fertilizers and weather.</p>
+        </section>
+
+        <section class="language-section">
+            <label for="language">Choose your language:</label>
+            <select id="language">
+                <option value="English">English</option>
+                <option value="Kannada">ಕನ್ನಡ</option>
+                <option value="Hindi">हिन्दी</option>
+            </select>
+        </section>
+
+        <section class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot-message">
+                    Namaste! 🌱 I am KrishiMitra. How can I help with your farming today?
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Type your farming question..."
+                >
+                <button id="sendButton">Send</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <span>🌾</span>
+                <h3>Crop Advice</h3>
+                <p>Get farming guidance.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🌦️</span>
+                <h3>Weather</h3>
+                <p>Weather-based advice.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🍃</span>
+                <h3>Disease Help</h3>
+                <p>Learn about crop diseases.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🧪</span>
+                <h3>Fertilizers</h3>
+                <p>Get fertilizer guidance.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>KrishiMitra © 2026 | Growing Together 🌱</p>
+        <p>Always verify important agricultural advice with a qualified expert.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
